@@ -112,3 +112,7 @@ Q4. **Cartographiez les risques liés au traitement des DCP par un schéma crois
 ---
 
 Q5. **Rédigez une note de synthése à l'intention du DSI pour l'informer des risques identifiés et leur hiérarchisation.**
+
+---
+
+Q6. **Pour l'un des risques jugés inacceptables ou à surveiller sur votre cartographie, proposez une mesure de sécurité (technique ou organisationnelle) permettant de le réduire. Indiquez comment évolue le niveau de risque (risque résiduel) sur la matrice en justifiant votre réponse.**

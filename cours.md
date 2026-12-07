@@ -165,3 +165,26 @@ L'ANSSI, au travers de sa méthode EBIOS, identifie différentes catégories d'i
 - **Impacts juridiques** : conséquences suite à une non-conformité légale, réglementaire, normative ou contractuelle
 
 - **Impacts sur l'image et la confiance** : conséquences sur l'image de l'organisation, la notoriété, la confiance des clients
+
+### Le traitement du risque et le risque résiduel
+
+La gestion des risques est un processus continu : il faut régulièrement réévaluer les risques, les vulnérabilités et les menaces, et ajuster les mesures de sécurité en conséquence. Tout se passe un peu comme dans une boucle infinie :
+
+- On identifie les risques : à chaque itération, on peut découvrir de nouvelles vulnérabilités ou menaces, et certaines peuvent aussi disparaître.
+
+- On évalue ou réévalue les risques identifiés ; un ancien risque peut bouger sur la cartographie, car :
+
+  - la menace M et/ou la vulnérabilité V associées peuvent être réévaluées (en mieux ou en pire), donc P = M x V peut changer ;
+  - l'impact I associé peut être réévalué (en mieux ou en pire), donc R = P x I peut changer.
+
+- On place / déplace les risques sur la cartographie.
+
+- On priorise les risques : les risques les plus éloignés de l'origine sont les plus critiques et doivent être traités en priorité (zone rouge).
+
+- On identifie les risques à traiter : en fonction des moyens disponibles, on va décider de traiter certains risques (prioritaires) et d'en laisser d'autres en attente.
+
+- On met en place des mesures de sécurité adéquates sur les risques choisis ; ces mesures peuvent faire baisser la probabilité P et/ou l'impact I associés au risque.
+
+- On réévalue les risques traités et on détermine le **risque résiduel** (le risque qui subsiste après traitement). Le risque résiduel peut être acceptable ou non, et il peut nécessiter un traitement supplémentaire. Tout cela sera vu à la prochaine itération.
+
+La gestion des risques n'est donc pas un travail ponctuel, qu'on fait une fois pour toutes, mais un processus permanent qui doit être intégré dans la culture de l'organisation. C'est un processus **itératif** (on revient sur les mêmes étapes régulièrement) et **continu** (on ne s'arrête jamais), qui nécessite une surveillance constante et une adaptation aux nouvelles menaces et vulnérabilités. Pour un professionnel de la cybersécurité, l'activité de **veille** est essentielle pour rester à jour sur les nouvelles menaces et vulnérabilités, et pour ajuster les mesures de sécurité en conséquence.
